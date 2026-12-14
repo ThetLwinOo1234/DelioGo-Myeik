@@ -1,0 +1,153 @@
+C:\Deli Food\Deligo\Deligo\bin\Deligo.dll.config
+C:\Deli Food\Deligo\Deligo\bin\Deligo.dll
+C:\Deli Food\Deligo\Deligo\bin\Deligo.pdb
+C:\Deli Food\Deligo\Deligo\bin\Antlr3.Runtime.dll
+C:\Deli Food\Deligo\Deligo\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Deli Food\Deligo\Deligo\bin\AspNet.ScriptManager.jQuery.dll
+C:\Deli Food\Deligo\Deligo\bin\EntityFramework.dll
+C:\Deli Food\Deligo\Deligo\bin\EntityFramework.SqlServer.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.Google.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Web.Infrastructure.dll
+C:\Deli Food\Deligo\Deligo\bin\Newtonsoft.Json.dll
+C:\Deli Food\Deligo\Deligo\bin\Owin.dll
+C:\Deli Food\Deligo\Deligo\bin\System.Web.Optimization.dll
+C:\Deli Food\Deligo\Deligo\bin\System.Web.Providers.dll
+C:\Deli Food\Deligo\Deligo\bin\WebGrease.dll
+C:\Deli Food\Deligo\Deligo\bin\System.Web.Optimization.xml
+C:\Deli Food\Deligo\Deligo\bin\Antlr3.Runtime.pdb
+C:\Deli Food\Deligo\Deligo\bin\Newtonsoft.Json.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Deli Food\Deligo\Deligo\bin\EntityFramework.xml
+C:\Deli Food\Deligo\Deligo\bin\EntityFramework.SqlServer.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.Google.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Deli Food\Deligo\Deligo\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Deli Food\Deligo\Deligo\obj\Debug\Deligo.csprojResolveAssemblyReference.cache
+C:\Deli Food\Deligo\Deligo\obj\Debug\Deligo.dll
+C:\Deli Food\Deligo\Deligo\obj\Debug\Deligo.pdb
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Deligo.dll.config
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Deligo.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Deligo.pdb
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Antlr3.Runtime.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\AspNet.ScriptManager.jQuery.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\EntityFramework.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\EntityFramework.SqlServer.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Google.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Web.Infrastructure.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Newtonsoft.Json.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Owin.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\System.Web.Optimization.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\System.Web.Providers.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\WebGrease.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\System.Web.Optimization.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Antlr3.Runtime.pdb
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Newtonsoft.Json.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\EntityFramework.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\EntityFramework.SqlServer.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Google.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\obj\Debug\Deligo.csprojResolveAssemblyReference.cache
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\obj\Debug\Deligo.dll
+C:\Myeik Deligo\Implementation\Myeik Deligo Implementation\Deligo\obj\Debug\Deligo.pdb
+C:\Myeik Deligo Implementation\Deligo\bin\Deligo.dll.config
+C:\Myeik Deligo Implementation\Deligo\bin\Deligo.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Deligo.pdb
+C:\Myeik Deligo Implementation\Deligo\bin\Antlr3.Runtime.dll
+C:\Myeik Deligo Implementation\Deligo\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Myeik Deligo Implementation\Deligo\bin\AspNet.ScriptManager.jQuery.dll
+C:\Myeik Deligo Implementation\Deligo\bin\EntityFramework.dll
+C:\Myeik Deligo Implementation\Deligo\bin\EntityFramework.SqlServer.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Google.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Web.Infrastructure.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Newtonsoft.Json.dll
+C:\Myeik Deligo Implementation\Deligo\bin\Owin.dll
+C:\Myeik Deligo Implementation\Deligo\bin\System.Web.Optimization.dll
+C:\Myeik Deligo Implementation\Deligo\bin\System.Web.Providers.dll
+C:\Myeik Deligo Implementation\Deligo\bin\WebGrease.dll
+C:\Myeik Deligo Implementation\Deligo\bin\System.Web.Optimization.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Antlr3.Runtime.pdb
+C:\Myeik Deligo Implementation\Deligo\bin\Newtonsoft.Json.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Myeik Deligo Implementation\Deligo\bin\EntityFramework.xml
+C:\Myeik Deligo Implementation\Deligo\bin\EntityFramework.SqlServer.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Google.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Myeik Deligo Implementation\Deligo\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Myeik Deligo Implementation\Deligo\obj\Debug\Deligo.csprojResolveAssemblyReference.cache
+C:\Myeik Deligo Implementation\Deligo\obj\Debug\Deligo.dll
+C:\Myeik Deligo Implementation\Deligo\obj\Debug\Deligo.pdb
